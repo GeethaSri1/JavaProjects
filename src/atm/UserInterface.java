@@ -44,7 +44,7 @@ public class UserInterface {
 		else {
 			System.out.println("INCORRECT ATM NUMBER OR PIN");
 		}
-		
+		scan.close();
 	}
 
 }
